@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EP115 小品牌怎麼在市場生存？8more 十年搶下一席之地｜頭洗下去了 創業543</title>
+<meta name="description" content="小品牌怎麼在大市場裡活下來、還搶到一席之地？Coai 和 Kalika 從 8more 走過十年的真實經驗，聊小品牌突圍的定位與信任累積。">
+<!-- ✅ 落地頁範例：配色與字體對齊 8more.com.tw（橘 #fa6400 / 玫瑰紅 #c74060 / 暖棕 #382d21 / Montserrat + Noto Sans TC） -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#fa6400;          /* 8more 主色 橘 */
+  --brand-dark:#e25600;
+  --rose:#c74060;           /* 輔色 玫瑰紅 */
+  --brown:#382d21;          /* 暖深棕（文字/footer） */
+  --ink:#333333;
+  --muted:#7a7167;
+  --bg:#fbf8f4;             /* 暖白底 */
+  --card:#ffffff;
+  --line:#efe7dd;
+  --soft:#fff6ee;           /* 橘色淡底 */
+  --radius:18px;
+  --shadow:0 8px 30px rgba(56,45,33,.08);
+  --title-font:'Montserrat','Noto Sans TC',sans-serif;
+  --body-font:'Noto Sans TC','Montserrat',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body-font);color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+
+/* ---------- Header ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--title-font);font-weight:800;font-size:26px;letter-spacing:-.5px;color:var(--brown)}
+.logo span{color:var(--brand)}
+.logo small{display:block;font-size:11px;font-weight:500;letter-spacing:3px;color:var(--muted)}
+.nav-links{display:flex;gap:26px;font-size:15px;font-weight:500;color:var(--brown)}
+.nav-links a:hover{color:var(--brand)}
+.nav-cta{background:var(--brand);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px}
+@media(max-width:680px){.nav-links{display:none}}
+
+/* ---------- Breadcrumb ---------- */
+.crumb{font-size:13px;color:var(--muted);padding:20px 0 0}
+.crumb a:hover{color:var(--brand)}
+.crumb b{color:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{padding:22px 0 8px}
+.ep-badge{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--brand-dark);font-family:var(--title-font);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid #ffe2cd}
+.ep-badge::before{content:"🎧"}
+h1{font-family:var(--body-font);font-weight:900;font-size:32px;line-height:1.4;color:var(--brown);margin:16px 0 14px;letter-spacing:-.3px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);align-items:center}
+.meta b{color:var(--rose);font-weight:700}
+.host{display:inline-flex;align-items:center;gap:8px}
+.host .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--rose));display:inline-block}
+
+/* ---------- Player ---------- */
+.player{margin:24px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.player iframe{border-radius:12px;width:100%}
+.listen-on{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.listen-on a{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--brown)}
+.listen-on a:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- Section ---------- */
+section{margin:40px 0}
+.h2{font-family:var(--body-font);font-weight:900;font-size:22px;color:var(--brown);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.h2::before{content:"";width:5px;height:22px;background:var(--brand);border-radius:3px}
+
+/* ---------- Key points ---------- */
+.points{display:grid;gap:14px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.point .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--brand-dark);font-family:var(--title-font);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.point p{font-size:15.5px;color:var(--ink)}
+.point b{color:var(--brown)}
+
+/* ---------- Lead magnet ---------- */
+.lead{background:linear-gradient(135deg,#fff6ee,#fdeef0);border:1px solid #ffe0cf;border-radius:var(--radius);padding:30px 26px;text-align:center;box-shadow:var(--shadow)}
+.lead .gift{font-size:34px}
+.lead h3{font-family:var(--body-font);font-weight:900;font-size:21px;color:var(--brown);margin:10px 0 6px}
+.lead p{color:var(--muted);font-size:14.5px;max-width:440px;margin:0 auto 18px}
+.form{display:flex;gap:10px;max-width:430px;margin:0 auto;flex-wrap:wrap}
+.form input{flex:1;min-width:200px;padding:14px 18px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-family:var(--body-font);background:#fff}
+.form input:focus{outline:none;border-color:var(--brand)}
+.form button{background:var(--brand);color:#fff;border:none;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;font-family:var(--body-font);cursor:pointer;white-space:nowrap}
+.form button:hover{background:var(--brand-dark)}
+.lead small{display:block;color:#a99c8e;font-size:12px;margin-top:12px}
+
+/* ---------- Discount / shop ---------- */
+.promo{background:var(--brown);color:#fff;border-radius:var(--radius);padding:30px 28px;text-align:center;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;background:radial-gradient(circle,rgba(250,100,0,.35),transparent 70%)}
+.promo .tag{font-size:13px;letter-spacing:2px;color:#f0c9a8;font-weight:600}
+.promo h3{font-family:var(--body-font);font-weight:900;font-size:22px;margin:8px 0 18px;position:relative}
+.promo h3 b{color:var(--brand)}
+.code-box{display:inline-flex;align-items:center;gap:0;background:#fff;border-radius:12px;overflow:hidden;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.code-box .code{font-family:var(--title-font);font-weight:800;font-size:26px;color:var(--brown);letter-spacing:3px;padding:14px 22px}
+.code-box button{background:var(--brand);color:#fff;border:none;padding:0 22px;align-self:stretch;font-weight:700;font-size:14px;cursor:pointer;font-family:var(--body-font)}
+.code-box button:hover{background:var(--brand-dark)}
+.promo .shopcta{display:inline-block;margin-top:20px;background:var(--brand);color:#fff;padding:14px 34px;border-radius:999px;font-weight:800;font-size:16px;position:relative}
+.promo .shopcta:hover{background:var(--brand-dark)}
+.promo .fine{display:block;margin-top:14px;color:#c9b8a8;font-size:12px;position:relative}
+
+/* ---------- Show notes ---------- */
+.notes{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px}
+.notes p{margin-bottom:14px;color:#444}
+.notes h4{font-weight:700;color:var(--brown);margin:18px 0 8px;font-size:16px}
+.chapters{list-style:none;margin:6px 0}
+.chapters li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.chapters time{flex:none;color:var(--brand-dark);font-family:var(--title-font);font-weight:700;font-size:13px;background:var(--soft);padding:2px 9px;border-radius:6px;height:fit-content}
+
+/* ---------- FAQ ---------- */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq summary{padding:16px 20px;font-weight:700;color:var(--brown);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:15.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:22px;font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 20px 18px;color:#555;font-size:14.5px}
+
+/* ---------- Related ---------- */
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:.15s}
+.rcard:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow)}
+.rcard .rep{font-family:var(--title-font);font-weight:800;color:var(--brand);font-size:13px}
+.rcard h5{font-weight:700;color:var(--brown);font-size:15.5px;margin:6px 0;line-height:1.5}
+.rcard span{font-size:13px;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--brown);color:#e9ddd0;margin-top:60px;padding:46px 0 30px}
+footer .wrap{max-width:1080px}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+footer .logo{color:#fff}
+footer .logo small{color:#b6a795}
+.fcol h6{color:#fff;font-size:14px;margin-bottom:12px;font-weight:700}
+.fcol a{display:block;color:#c9b9a8;font-size:14px;padding:4px 0}
+.fcol a:hover{color:var(--brand)}
+.copy{border-top:1px solid #4d4031;margin-top:30px;padding-top:20px;font-size:12.5px;color:#9d8d7c;text-align:center}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="nav">
+    <a href="#" class="logo">8<span>more</span><small>白木耳・養生</small></a>
+    <nav class="nav-links">
+      <a href="#">線上商城</a>
+      <a href="#">品牌故事</a>
+      <a href="#">部落格</a>
+      <a href="#" style="color:var(--brand);font-weight:700">Podcast</a>
+    </nav>
+    <a href="#promo" class="nav-cta">聽眾優惠 →</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- breadcrumb -->
+  <div class="crumb"><a href="#">首頁</a> ／ <a href="#">頭洗下去了 創業543</a> ／ <b>EP115</b></div>
+
+  <!-- ============ HERO ============ -->
+  <div class="hero">
+    <span class="ep-badge">EP115・品牌經營</span>
+    <h1>小品牌怎麼在市場生存？<br>8more 十年搶下一席之地</h1>
+    <div class="meta">
+      <span class="host"><span class="dot"></span><b>Coai &amp; Kalika</b></span>
+      <span>· 頭洗下去了 創業543</span>
+      <span>· 約 22 分鐘</span>
+      <span>· 2024/04/12</span>
+    </div>
+  </div>
+
+  <!-- ============ PLAYER ============ -->
+  <div class="player">
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/show/3wrPABAALGwLSZ3yWW1ybr?utm_source=generator&theme=0" height="232" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify 播放器"></iframe>
+    <div class="listen-on">
+      <a href="#">🟢 Spotify</a>
+      <a href="#"> Apple Podcasts</a>
+      <a href="#">▶️ YouTube</a>
+      <a href="#">🎵 KKBOX</a>
+    </div>
+  </div>
+
+  <!-- ============ KEY POINTS ============ -->
+  <section>
+    <div class="h2">這集 3 個重點</div>
+    <div class="points">
+      <div class="point"><span class="n">1</span><p><b>小品牌別跟大廠拚資源。</b>資源拚不過，就拚「被記住」——把有限的力氣集中在一個對的定位上，而不是什麼都想做。</p></div>
+      <div class="point"><span class="n">2</span><p><b>信任是長期累積、關鍵時刻兌現。</b>8more 走十年累積的口碑，讓知名品牌主動上門談合作——這就是小品牌真正的護城河。</p></div>
+      <div class="point"><span class="n">3</span><p><b>「一席之地」不是搶來的，是被需要出來的。</b>先成為某個族群「非你不可」的選擇，市場自然會留位子給你。</p></div>
+    </div>
+  </section>
+
+  <!-- ============ LEAD MAGNET ============ -->
+  <section>
+    <div class="lead">
+      <div class="gift">🎁</div>
+      <h3>免費領取：中小企業主實戰檢核清單</h3>
+      <p>把這集的小品牌生存心法，整理成一張可以馬上對照的清單。留個 Email，立刻寄給你。</p>
+      <form class="form" onsubmit="return fakeSubmit(event)">
+        <input type="email" placeholder="你的 Email" required>
+        <button type="submit">免費索取</button>
+      </form>
+      <small>＊我們只寄有用的創業內容，隨時可退訂。｜來源追蹤：ep115</small>
+    </div>
+  </section>
+
+  <!-- ============ DISCOUNT / SHOP ============ -->
+  <section id="promo">
+    <div class="promo">
+      <div class="tag">PODCAST 聽眾專屬</div>
+      <h3>聽完想補一下？<b>白木耳飲</b>首購折 NT$100</h3>
+      <div class="code-box">
+        <span class="code" id="code">CK115</span>
+        <button onclick="copyCode()" id="copyBtn">複製</button>
+      </div>
+      <br>
+      <a class="shopcta" href="https://www.8more.com.tw/?utm_source=podcast&utm_medium=landing&utm_campaign=ep115&utm_content=promo">用 CK115 去逛 8more 商城 →</a>
+      <span class="fine">結帳輸入折扣碼即享優惠｜此碼專屬本集，方便我們知道是 EP115 帶你來的 😊</span>
+    </div>
+  </section>
+
+  <!-- ============ SHOW NOTES ============ -->
+  <section>
+    <div class="h2">完整內容</div>
+    <div class="notes">
+      <p>小品牌怎麼在大市場裡活下來、還搶到一席之地？這集 Coai 和 Kalika 從最近接到幾個知名品牌的合作談起，回頭看 8more 走過十年是怎麼站穩的。</p>
+      <p>他們聊到：小品牌不跟大廠拚資源，要靠什麼被看見；怎麼把有限的力氣集中在對的定位上；長期累積的信任，又如何在關鍵時刻換來合作機會。給正在做品牌、苦惱怎麼突圍的你，一份過來人的真實經驗。</p>
+      <h4>本集章節</h4>
+      <ul class="chapters">
+        <li><time>00:00</time><span>開場：為什麼最近大品牌來找 8more 合作</span></li>
+        <li><time>03:40</time><span>小品牌的困境：又小又慢，還有得玩嗎？</span></li>
+        <li><time>09:15</time><span>定位的取捨：把力氣集中在一個點</span></li>
+        <li><time>15:30</time><span>信任如何在十年後兌現成機會</span></li>
+        <li><time>19:50</time><span>給小品牌的一句話</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section>
+    <div class="h2">常見問題</div>
+    <div class="faq">
+      <details open>
+        <summary>小品牌資源少，第一步該先做什麼？</summary>
+        <div class="a">先把定位收窄，找出你能成為「某個族群非你不可」的那個點，再把有限資源全押在這個點上，而不是什麼客群都想討好。</div>
+      </details>
+      <details>
+        <summary>8more 是做什麼的品牌？</summary>
+        <div class="a">8more 是台灣的白木耳養生飲品牌，由 Coai（林益慶）與 Kalika（郭怡妙）共同創辦，《頭洗下去了 創業543》就是他們分享真實創業經驗的 Podcast。</div>
+      </details>
+      <details>
+        <summary>折扣碼 CK115 怎麼用？</summary>
+        <div class="a">點上方按鈕複製 CK115，到 8more 線上商城結帳時輸入即可享首購優惠。這組碼是本集專屬，方便我們追蹤是哪一集內容帶你來的。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ RELATED ============ -->
+  <section>
+    <div class="h2">延伸收聽</div>
+    <div class="related">
+      <a class="rcard" href="#"><div class="rep">EP75</div><h5>小品牌生存策略｜又小又慢的品牌怎麼贏</h5><span>大吃小、快吃慢，小品牌的翻身角度</span></a>
+      <a class="rcard" href="#"><div class="rep">EP16</div><h5>提升品牌心佔率｜怎麼讓顧客記得你、願意再回購</h5><span>讓小品牌在大通路裡也被想起</span></a>
+      <a class="rcard" href="#"><div class="rep">EP14</div><h5>產品很好為什麼沒人買？找出顧客痛點</h5><span>東西做得好卻賣不動該怎麼辦</span></a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div style="max-width:280px">
+        <a href="#" class="logo">8<span style="color:var(--brand)">more</span><small>白木耳・養生</small></a>
+        <p style="font-size:13.5px;color:#bcac9a;margin-top:14px">真實的創業故事，從一碗白木耳開始。《頭洗下去了 創業543》每週和你聊中小企業經營的真心話。</p>
+      </div>
+      <div class="fcol"><h6>關於</h6><a href="#">品牌故事</a><a href="#">部落格</a><a href="#">Podcast 全集</a></div>
+      <div class="fcol"><h6>商城</h6><a href="#">白木耳飲</a><a href="#">燕窩系列</a><a href="#">禮盒</a></div>
+      <div class="fcol"><h6>追蹤我們</h6><a href="#">Spotify</a><a href="#">Apple Podcasts</a><a href="#">YouTube</a><a href="#">Instagram</a></div>
+    </div>
+    <div class="copy">© 2026 8more 白木耳　｜　頭洗下去了 創業543　｜　本頁為落地頁設計範例（demo）</div>
+  </div>
+</footer>
+
+<script>
+function copyCode(){
+  const c=document.getElementById('code').innerText;
+  navigator.clipboard.writeText(c).then(()=>{
+    const b=document.getElementById('copyBtn');b.innerText='已複製 ✓';
+    setTimeout(()=>b.innerText='複製',1800);
+  });
+}
+function fakeSubmit(e){e.preventDefault();alert('（範例）已送出！正式版會把這筆 Email 帶上 ep115 來源標籤寫入名單，並寄出檢核清單。');return false;}
+</script>
+</body>
+</html>
